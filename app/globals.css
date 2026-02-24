@@ -3,21 +3,24 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --cream: #F5F0EA;
+  --white: #FFFFFF;
+  --terracotta: #D4845A;
+  --sage: #A8B5A0;
+  --charcoal: #1C1917;
+  --warm-grey: #9B9590;
+  --light-grey: #EDEBE8;
+  --sage-light: #E8EDE5;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  color: var(--charcoal);
+  background: var(--cream);
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 @layer utilities {
